@@ -6,7 +6,7 @@
 ---
 
 ## 📅 Último Festivo Encontrado
-> ✅ **Fecha:** `2026-11-30`  
+> ✅ **Fecha:** `2026-12-01`  
 > 🌍 **País:** `N/A 🏳 (N/A)`  
 > 🎉 **Festivo:** `No hay festivos registrados en la base de datos.`  
 > 🔰 **Bandera:**
@@ -27,4 +27,4 @@
 📝 *Este proyecto es parte de una automatización para registrar festividades globales.*  
 🌟 **¡No olvides dar ⭐️ al repo si te gusta!** 🚀
 
-<!-- Actualizado automáticamente el 2026-11-30 21:22:53 -->
+<!-- Actualizado automáticamente el 2026-12-01 18:35:58 -->
